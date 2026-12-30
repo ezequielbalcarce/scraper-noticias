@@ -45,6 +45,6 @@ La primera vez descarga el modelo de sentimientos, así que tarda un poco más.
 ## Limitaciones
 
 - Depende del HTML de cada diario: si cambia la página, hay que actualizar los selectores. El programa avisa cuando un diario no devuelve noticias y lo deja afuera del análisis.
-- En la ejecución de arriba faltan Clarín, Ámbito y C5N, porque no se pudieron consultar.
+- A diciembre de 2026 funcionan 7 de los 10 diarios: Ámbito y C5N rechazan las consultas automáticas (error 403) y Clarín cambió su HTML, así que falta actualizar sus selectores.
 - De Página 12 solo se obtienen el título y el resumen, por lo que su similitud con el resto da más baja.
 - El modelo de sentimientos fue entrenado con tweets y la muestra es chica: los valores muestran el tono de esos titulares, no la postura del diario.
