@@ -1,0 +1,9 @@
+requests
+beautifulsoup4
+unidecode
+nltk
+scikit-learn
+numpy
+matplotlib
+seaborn>=0.13
+pysentimiento
